@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="FfcL6pZ7WMfMMTsHB_yx">
+    <mxGraphModel dx="1334" dy="729" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zIYf8UslABufQC59Uq5A-2" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.eventbridge;labelPerimeter=1;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;EventBridge Schedule&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: monospace;&quot;&gt;CloudBackupDailySchedule&lt;/span&gt;&lt;font face=&quot;monospace&quot;&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="100" x="270" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-18" edge="1" parent="1" source="zIYf8UslABufQC59Uq5A-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zIYf8UslABufQC59Uq5A-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-19" connectable="0" parent="zIYf8UslABufQC59Uq5A-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;labelAutoRotate=1;" value="Read / Restore" vertex="1">
+          <mxGeometry relative="1" x="0.0989" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-47" edge="1" parent="1" source="zIYf8UslABufQC59Uq5A-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zIYf8UslABufQC59Uq5A-14">
+          <mxGeometry relative="1" x="-0.686" as="geometry">
+            <Array as="points">
+              <mxPoint x="425" y="360" />
+              <mxPoint x="300" y="360" />
+            </Array>
+            <mxPoint x="425" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-53" connectable="0" parent="zIYf8UslABufQC59Uq5A-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Execution Logs" vertex="1">
+          <mxGeometry relative="1" x="-0.1209" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-48" edge="1" parent="1" source="zIYf8UslABufQC59Uq5A-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zIYf8UslABufQC59Uq5A-41">
+          <mxGeometry relative="1" x="0.0027" as="geometry">
+            <Array as="points">
+              <mxPoint x="425" y="330" />
+              <mxPoint x="110" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-51" connectable="0" parent="zIYf8UslABufQC59Uq5A-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Assumes Role" vertex="1">
+          <mxGeometry relative="1" x="0.4587" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-3" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;labelPerimeter=1;" value="&lt;div&gt;&lt;code&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;AWS Lambda&lt;/font&gt;&lt;/b&gt;&lt;/code&gt;&lt;/div&gt;&lt;code&gt;CloudBackupFunction&lt;/code&gt;" vertex="1">
+          <mxGeometry height="78" width="78" x="386" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-4" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;labelPerimeter=1;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;S3 Source&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;Source S3 Bucket" vertex="1">
+          <mxGeometry height="78" width="78" x="100" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-5" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;labelPerimeter=1;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;S3 Destination&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;Destination S3 Bucket" vertex="1">
+          <mxGeometry height="78" width="78" x="640" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-57" edge="1" parent="1" source="zIYf8UslABufQC59Uq5A-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zIYf8UslABufQC59Uq5A-12">
+          <mxGeometry relative="1" x="0.0108" as="geometry">
+            <Array as="points">
+              <mxPoint x="757" y="510" />
+              <mxPoint x="756" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-58" connectable="0" parent="zIYf8UslABufQC59Uq5A-57" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Email Alert" vertex="1">
+          <mxGeometry relative="1" x="0.1398" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-7" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#E7157B;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sns;labelPerimeter=1;" value="&lt;div&gt;&lt;code&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;SNS Topic&lt;/font&gt;&lt;/b&gt;&lt;/code&gt;&lt;/div&gt;&lt;code&gt;CloudBackupFailureAlerts&lt;/code&gt;" vertex="1">
+          <mxGeometry height="78" width="78" x="718" y="362" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-12" parent="1" style="image;html=1;image=img/lib/clip_art/networking/Email_128x128.png;labelPerimeter=1;" value="&lt;div&gt;&lt;code&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Admin Emai&lt;/b&gt;&lt;/font&gt;&lt;/code&gt;&lt;/div&gt;&lt;code&gt;Failure Notifications&lt;/code&gt;" vertex="1">
+          <mxGeometry height="78" width="80" x="716" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-14" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.cloudwatch_logs;labelPerimeter=1;" value="&lt;code&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;CloudWatch Logs&lt;/b&gt;&lt;/font&gt;&lt;/code&gt;&lt;div&gt;&lt;code&gt;&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;p&gt;&lt;/p&gt;&lt;/td&gt;&lt;td&gt;&lt;p&gt;&lt;code&gt;/aws/lambda/CloudBackupFunction&lt;/code&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="78" x="240" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-55" edge="1" parent="1" source="zIYf8UslABufQC59Uq5A-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zIYf8UslABufQC59Uq5A-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-56" connectable="0" parent="zIYf8UslABufQC59Uq5A-55" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Alarm Notification" vertex="1">
+          <mxGeometry relative="1" x="0.0689" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-15" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#E7157B;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.alarm;labelPerimeter=1;" value="&lt;div&gt;&lt;code&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;CloudWatch Alarm&lt;/font&gt;&lt;/b&gt;&lt;/code&gt;&lt;/div&gt;&lt;code&gt;CloudBackupFailureAlarm&lt;/code&gt;" vertex="1">
+          <mxGeometry height="78" width="78" x="510" y="362" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-16" edge="1" parent="1" source="zIYf8UslABufQC59Uq5A-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;align=center;" target="zIYf8UslABufQC59Uq5A-3">
+          <mxGeometry relative="1" x="0.0036" as="geometry">
+            <mxPoint x="280" y="50" as="sourcePoint" />
+            <mxPoint x="475" y="129.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-17" connectable="0" parent="zIYf8UslABufQC59Uq5A-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;labelPosition=center;verticalLabelPosition=middle;" value="Daily Trigger" vertex="1">
+          <mxGeometry relative="1" x="-0.0691" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-22" edge="1" parent="1" source="zIYf8UslABufQC59Uq5A-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="zIYf8UslABufQC59Uq5A-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-23" connectable="0" parent="zIYf8UslABufQC59Uq5A-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;labelAutoRotate=1;" value="Backup / Read" vertex="1">
+          <mxGeometry relative="1" x="0.0389" as="geometry" />
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-27" edge="1" parent="1" source="zIYf8UslABufQC59Uq5A-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.041;exitY=0.475;exitDx=0;exitDy=0;exitPerimeter=0;" target="zIYf8UslABufQC59Uq5A-15">
+          <mxGeometry relative="1" x="0.3266" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="417.6" />
+              <mxPoint x="430" y="417.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-29" connectable="0" parent="zIYf8UslABufQC59Uq5A-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&#xa;Errors Metric&#xa;&#xa;" vertex="1">
+          <mxGeometry relative="1" x="0.2298" y="6" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zIYf8UslABufQC59Uq5A-41" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.single_sign_on;labelPerimeter=1;" value="&lt;br style=&quot;color: rgb(0, 0, 0); white-space: normal;&quot;&gt;&lt;code style=&quot;color: rgb(0, 0, 0); white-space: normal;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;AWS IAM Role&lt;/font&gt;&lt;/b&gt;&lt;/code&gt;&lt;br style=&quot;color: rgb(0, 0, 0); white-space: normal;&quot;&gt;&lt;code style=&quot;color: rgb(0, 0, 0); white-space: normal;&quot;&gt;CloudBackupLambdaRole&lt;/code&gt;" vertex="1">
+          <mxGeometry height="78" width="78" x="70" y="352" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
